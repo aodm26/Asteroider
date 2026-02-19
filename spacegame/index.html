@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>3D Space Shooter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="ui">SCORE: <span id="score">0</span></div>
+    <div id="leaderboard" style="position: absolute; top: 60px; left: 20px; color: #00ff00; font-family: monospace;"></div>
+    <div id="instructions">WASD/ARROWS to Move | SPACE to Shoot</div>
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+            }
+        }
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
